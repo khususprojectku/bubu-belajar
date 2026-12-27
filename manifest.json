@@ -1,0 +1,17 @@
+{
+  "name": "Bubu Belajar — Calistung Anak",
+  "short_name": "Bubu Belajar",
+  "description": "Aplikasi belajar membaca, menulis, dan berhitung yang ceria, tenang, bilingual, dan bebas iklan untuk anak usia dini.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FFF8EC",
+  "theme_color": "#3AA6F5",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./assets/bubu-happy.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
